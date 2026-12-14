@@ -1,6 +1,6 @@
 # Hi, I'm Chris
 
-Biologist turned data analyst in Minneapolis. I have a B.S. in Biology and an M.P.S. in Biotechnology, and I build with Python, SQL, and AI/ML tools — mostly where data, biology, and software overlap.
+Lab/shop worker turned dev/data analyst in Minnesota. I have a B.S. in Biology and an M.P.S. in Biotechnology, and I build with Python, SQL, and AI/ML tools — mostly where data, bio lab, shop machines and software overlap.
 
 My path here ran from the lab to data analysis to writing software, and each step left something behind: biology taught me to ask how a system actually works, data work taught me to check whether the numbers agree, and building tools taught me to care about the person on the other end of them. I'm a curious person who likes figuring out how systems work, then making them a little more reliable.
 
