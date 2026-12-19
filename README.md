@@ -12,8 +12,14 @@ My path here ran from the lab to data analysis to writing software, and each ste
 
 ## Open source
 
-I contribute fixes to projects I use — small, tested changes that fix the underlying problem rather than the symptom, including a [merged fix to rex-annotation](https://github.com/arrokh/rex-annotation/pull/77).
+I contribute fixes to projects I use â€” small, tested changes that fix the underlying problem rather than the symptom. Recent merged work:
 
+- [MultiQC](https://github.com/MultiQC/MultiQC/pull/3840) â€” fixed a QUAST module crash when predicted-genes rate is `-`
+- [tuicr](https://github.com/agavra/tuicr/pull/1083) â€” Forgejo/Codeberg as an officially supported review target
+- [clutch.rex](https://github.com/kevinswiber/clutch.rex/pull/40) â€” filesystem/executable checks on Alpine
+- [neopane](https://github.com/spiritledsoftware/neopane/pull/328) â€” test harness prints recent notes and grid on timeout instead of a bare panic
+- [rex-tg](https://github.com/arrokh/rex-tg/pull/145) â€” merged contribution to the Rex Telegram bridge
+- [muse4ai](https://github.com/andrew-babo/muse4ai/pull/35) â€” CLI now shows Muse's offered options in `wait`/`task` output
 ## Tools I reach for
 
 `Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `Jupyter` · `Biopython` · `Hugging Face` · `Postgres` · `Git/GitHub`
