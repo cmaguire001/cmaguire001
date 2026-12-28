@@ -14,12 +14,16 @@ My path here ran from the lab to data analysis to writing software, and each ste
 
 I contribute fixes to projects I use — small, tested changes that fix the underlying problem rather than the symptom. Recent merged work:
 
-- [MultiQC](https://github.com/MultiQC/MultiQC/pull/3840) — fixed a QUAST module crash when predicted-genes rate is `-`
-- [tuicr](https://github.com/agavra/tuicr/pull/1083) — Forgejo/Codeberg as an officially supported review target
-- [clutch.rex](https://github.com/kevinswiber/clutch.rex/pull/40) — filesystem/executable checks on Alpine
-- [neopane](https://github.com/spiritledsoftware/neopane/pull/328) — test harness prints recent notes and grid on timeout instead of a bare panic
-- [rex-tg](https://github.com/arrokh/rex-tg/pull/145) — merged contribution to the Rex Telegram bridge
-- [muse4ai](https://github.com/andrew-babo/muse4ai/pull/35) — CLI now shows Muse's offered options in `wait`/`task` output
+<!-- open-source:start -->
+- [rex-tg](https://github.com/arrokh/rex-tg/pull/163) - Recheck typing row after error-recovery check before paste and Enter
+- [airspace](https://github.com/mayberuk/airspace/pull/25) - Supply stdio on attach without inferring the request kind from the id
+- [rex-tg](https://github.com/arrokh/rex-tg/pull/149) - local `rex-tg unpair` to revoke the paired owner, with revocation-race regression tests
+- [MultiQC](https://github.com/MultiQC/MultiQC/pull/3853) - Fix bargraph crash on explicit NaN and infinity values
+- [netket](https://github.com/netket/netket/pull/2341) - Fix LocalLiouvillian.to_linear_operator with real density matrices
+- [neopane](https://github.com/spiritledsoftware/neopane/pull/328) - test harness prints recent notes and grid on timeout instead of a bare panic
+- [muse4ai](https://github.com/andrew-babo/muse4ai/pull/35) - CLI now shows Muse's offered options in `wait`/`task` output
+- [MultiQC](https://github.com/MultiQC/MultiQC/pull/3840) - fixed a QUAST module crash when predicted-genes rate is `-`
+<!-- open-source:end -->
 
 ## Tools I reach for
 
@@ -29,3 +33,4 @@ I contribute fixes to projects I use — small, tested changes that fix the unde
 
 - 📍 Minneapolis, MN — remote-friendly
 - 💼 I like work where a biology background is an asset.
+
